@@ -138,7 +138,3 @@ Implementé estructuras de datos complejas para modelar la navegación y la inte
 ## Contacto
 
 Email: [martinezroserojuanpablo@gmail.com](mailto:martinezroserojuanpablo@gmail.com)
-
-GitHub: https://github.com/TU-USUARIO
-
-LinkedIn: TU-LINKEDIN
